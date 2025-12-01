@@ -16,11 +16,13 @@ def calculator(a,b,operation):
     else:
         return "Error: Invalid operation"
 
-a = 12
-b = 6
+a = 18
+b = 3
 operators = ['+', '-', '*', '/', '^']
 
 for op in operators:
     result = calculator(a, b, op)
     print(f"{a} {op} {b} = {result}")
+
+
     
