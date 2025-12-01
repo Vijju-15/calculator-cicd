@@ -10,13 +10,13 @@ def calculator(a,b,operation):
             return a / b
     elif operation == '^':
         if b >= 0:
-            return a ** b   
+            return a ** b       
         else:
             return "Error: Division by zero"
     else:
         return "Error: Invalid operation"
 
-a = 18
+a = 48
 b = 3
 operators = ['+', '-', '*', '/', '^']
 
