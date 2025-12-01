@@ -9,7 +9,7 @@ pipeline{
         stage('Package'){
             steps{
                 bat """
-                pip install math numpy
+                pip install numpy
                 """
             }
         }
